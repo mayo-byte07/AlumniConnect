@@ -123,6 +123,21 @@ const SignUp = () => {
 
             <Separator />
 
+            <div className="space-y-2">
+              <p className="text-center text-sm text-muted-foreground">also can be logged in by</p>
+              <Button variant="outline" className="w-full" asChild>
+                <a href="/api/auth/google/login" className="flex items-center justify-center gap-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 533.5 544.3" className="h-4 w-4" aria-hidden="true" focusable="false">
+                    <path fill="#4285F4" d="M533.5 278.4c0-18.5-1.7-36.4-4.9-53.7H272v101.5h147.1c-6.3 34.1-25.2 63-53.8 82.3v68h86.9c50.8-46.8 80.3-115.8 80.3-198.1z"/>
+                    <path fill="#34A853" d="M272 544.3c72.9 0 134.2-24.1 178.9-65.8l-86.9-68c-24.1 16.2-55 25.8-92 25.8-70.6 0-130.5-47.7-151.9-111.9h-89.9v70.3c44.5 88 136.6 149.6 241.8 149.6z"/>
+                    <path fill="#FBBC04" d="M120.1 324.4c-10.3-30.6-10.3-64 0-94.6v-70.3H30.2C10.9 196.2 0 234.2 0 272.2s10.9 76 30.2 112.7l89.9-70.5z"/>
+                    <path fill="#EA4335" d="M272 107.7c39.6-.6 77.6 14.6 106.6 41.6l79.6-79.6C404.9 25 343.6.9 272 1 166.7 1 74.6 62.6 30.2 150.6l89.9 70.3C141.5 156.6 201.4 108.9 272 107.7z"/>
+                  </svg>
+                  <span>Continue with Google</span>
+                </a>
+              </Button>
+            </div>
+
             <p className="text-center text-sm text-muted-foreground">
               Already have an account?{" "}
               <Link to="/signin" className="text-primary hover:text-primary-dark font-medium">

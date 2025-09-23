@@ -17,20 +17,14 @@ def create_app() -> FastAPI:
         settings.frontend_origin,
         "http://localhost:8080",
         "http://127.0.0.1:8080",
-<<<<<<< HEAD
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
         "http://192.168.30.1:8080",
         "http://192.168.1.58:8080",
         "http://192.168.182.1:8080",
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
         "http://192.168.30.1:5173",
         "http://192.168.1.58:5173",
         "http://192.168.182.1:5173",
-=======
-        "http://192.168.30.1:8080",
-        "http://192.168.1.58:8080",
-        "http://192.168.182.1:8080",
->>>>>>> db2c2f94040915e3d5c80361d53410289d0b1b09
     })
 
     app.add_middleware(
@@ -45,14 +39,7 @@ def create_app() -> FastAPI:
     def on_startup():
         init_db()
 
-<<<<<<< HEAD
     # /me is now defined directly in the auth router using get_current_user
-=======
-    # Override /me dependency to use get_current_user
-    @auth_router.router.get("/me", response_model=UserRead)  # type: ignore[attr-defined]
-    def me(current_user: User = Depends(get_current_user)):
-        return current_user
->>>>>>> db2c2f94040915e3d5c80361d53410289d0b1b09
 
     app.include_router(auth_router.router)
     app.include_router(alumni_router.router)
