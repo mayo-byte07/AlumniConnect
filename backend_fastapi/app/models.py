@@ -46,6 +46,28 @@ class AlumniRead(AlumniBase):
     user_id: int
 
 
+class PublicAlumniBase(SQLModel):
+    first_name: str
+    last_name: str
+    graduation_year: int
+    department: str
+    current_position: Optional[str] = None
+    company: Optional[str] = None
+    bio: Optional[str] = None
+
+
+class PublicAlumni(PublicAlumniBase, table=True):
+    id: Optional[int] = Field(default=None, primary_key=True)
+
+
+class PublicAlumniCreate(PublicAlumniBase):
+    pass
+
+
+class PublicAlumniRead(PublicAlumniBase):
+    id: int
+
+
 class EventBase(SQLModel):
     title: str
     description: Optional[str] = None

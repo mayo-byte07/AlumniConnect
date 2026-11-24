@@ -10,28 +10,19 @@ import Footer from "@/components/Footer";
 const About = () => {
   const team = [
     {
-      name: "Sarah Johnson",
-      role: "CEO & Founder",
-      bio: "Former university administrator with 15+ years in alumni relations.",
-      image: "/placeholder-avatar.jpg"
+      name: "Piyush Singh",
+      role: "Frontend and AI Integeration",
     },
     {
-      name: "Michael Chen",
-      role: "CTO",
-      bio: "Tech veteran who built platforms serving millions of users.",
-      image: "/placeholder-avatar.jpg"
+      name: "Swapnil Kumar and Nishant Saini",
+      role: "Backend Development",    },
+    {
+      name: "Harsh Katarya and Yash Pandey",
+      role: "Database Management",
     },
     {
-      name: "Emily Rodriguez",
-      role: "Head of Product",
-      bio: "UX expert passionate about connecting communities.",
-      image: "/placeholder-avatar.jpg"
-    },
-    {
-      name: "David Thompson",
-      role: "VP of Engineering",
-      bio: "Full-stack engineer with expertise in scalable systems.",
-      image: "/placeholder-avatar.jpg"
+      name: "Ritika Gupta",
+      role: "Team Management and Blueprint Design",
     }
   ];
 

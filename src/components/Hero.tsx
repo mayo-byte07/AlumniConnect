@@ -21,7 +21,7 @@ const Hero = () => {
                 </span>
               </h1>
               <p className="text-xl text-muted-foreground max-w-2xl">
-                A comprehensive platform to manage, engage, and strengthen relationships with your institution's alumni community. Transform scattered data into meaningful connections.
+                A centralized alumni management platform to store and update alumni data, with powerful tools for communication, networking, events, mentorship, career tracking, and donations—built for administrators and alumni.
               </p>
             </div>
 

@@ -34,7 +34,7 @@ const features = [
   {
     icon: MessageSquare,
     title: "Communication Hub",
-    description: "Send targeted announcements, newsletters, and updates to specific alumni groups or the entire network.",
+    description: "Targeted announcements, newsletters, in-app toasts, and notifications to keep everyone engaged.",
     badge: null
   },
   {
@@ -46,7 +46,7 @@ const features = [
   {
     icon: TrendingUp,
     title: "Analytics Dashboard",
-    description: "Track engagement metrics, donation patterns, and alumni career progression with detailed insights.",
+    description: "Track engagement metrics, donations, mentorship impact, and career progression with detailed insights.",
     badge: null
   },
   {

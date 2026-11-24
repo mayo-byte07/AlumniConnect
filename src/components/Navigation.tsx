@@ -62,16 +62,16 @@ const Navigation = () => {
             Contact
           </Link>
         </div>
-
+          
         <div className="hidden md:flex items-center space-x-4">
-          <Link to="/signin">
-            <Button variant="ghost" size="sm">
-              Sign In
+          <Link to="/admin-dashboard">
+            <Button variant="outline" size="sm">
+              Admin
             </Button>
           </Link>
-          <Link to="/signup">
-            <Button size="sm" className="bg-gradient-to-r from-primary to-primary-light hover:from-primary-dark hover:to-primary">
-              Get Started
+          <Link to="/alumni-dashboard">
+            <Button variant="outline" size="sm">
+              Alumni
             </Button>
           </Link>
         </div>
@@ -128,14 +128,14 @@ const Navigation = () => {
               Contact
             </Link>
             <div className="pt-2 space-y-2">
-              <Link to="/signin" onClick={() => setIsMenuOpen(false)}>
-                <Button variant="ghost" size="sm" className="w-full justify-start">
-                  Sign In
+              <Link to="/admin-dashboard" onClick={() => setIsMenuOpen(false)}>
+                <Button variant="outline" size="sm" className="w-full justify-start">
+                  Admin
                 </Button>
               </Link>
-              <Link to="/signup" onClick={() => setIsMenuOpen(false)}>
-                <Button size="sm" className="w-full bg-gradient-to-r from-primary to-primary-light">
-                  Get Started
+              <Link to="/alumni-dashboard" onClick={() => setIsMenuOpen(false)}>
+                <Button variant="outline" size="sm" className="w-full justify-start">
+                  Alumni
                 </Button>
               </Link>
             </div>

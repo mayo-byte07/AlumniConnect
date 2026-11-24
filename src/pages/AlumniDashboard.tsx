@@ -16,8 +16,13 @@ import {
   Edit
 } from "lucide-react";
 import { Link } from "react-router-dom";
+import { useState } from "react";
+import { useToast } from "@/hooks/use-toast";
 
 const AlumniDashboard = () => {
+  const { toast } = useToast();
+  const [notificationsOn, setNotificationsOn] = useState(false);
+
   const upcomingEvents = [
     { title: "Alumni Networking Night", date: "March 15, 2024", location: "San Francisco", attending: 142 },
     { title: "Career Development Workshop", date: "March 22, 2024", location: "Online", attending: 89 },
@@ -43,15 +48,28 @@ const AlumniDashboard = () => {
               <Badge variant="outline">Alumni Portal</Badge>
             </div>
             <div className="flex items-center space-x-2">
-              <Button variant="ghost" size="sm">
+              <Button
+                variant="ghost"
+                size="sm"
+                onClick={() => {
+                  setNotificationsOn((prev) => {
+                    const next = !prev;
+                    toast({
+                      title: next ? "Notifications on" : "Notifications off",
+                      description: next
+                        ? "You will receive alerts about activity."
+                        : "Alerts are muted until you turn them on again.",
+                    });
+                    return next;
+                  });
+                }}
+                aria-pressed={notificationsOn}
+              >
                 <Bell className="h-4 w-4" />
               </Button>
               <Button variant="ghost" size="sm">
                 <Settings className="h-4 w-4" />
               </Button>
-              <Link to="/signin">
-                <Button variant="outline" size="sm">Sign Out</Button>
-              </Link>
             </div>
           </div>
         </div>

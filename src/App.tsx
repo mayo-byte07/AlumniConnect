@@ -11,6 +11,7 @@ import Contact from "./pages/Contact";
 import Demo from "./pages/Demo";
 import AdminDashboard from "./pages/AdminDashboard";
 import AlumniDashboard from "./pages/AlumniDashboard";
+import Profile from "./pages/Profile";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -30,6 +31,7 @@ const App = () => (
           <Route path="/demo" element={<Demo />} />
           <Route path="/admin-dashboard" element={<AdminDashboard />} />
           <Route path="/alumni-dashboard" element={<AlumniDashboard />} />
+          <Route path="/profile" element={<Profile />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

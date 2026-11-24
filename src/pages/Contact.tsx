@@ -16,14 +16,14 @@ const Contact = () => {
       icon: Mail,
       title: "Email Support",
       description: "Get help from our support team",
-      contact: "support@alumniconnect.com",
+      contact: "piyushsinghdhanwal@gmail.com",
       response: "Within 2 hours"
     },
     {
       icon: Phone,
       title: "Phone Support",
       description: "Speak directly with our team",
-      contact: "+1 (555) 123-4567",
+      contact: "+91 7386813230",
       response: "Mon-Fri 9AM-6PM PST"
     },
     {

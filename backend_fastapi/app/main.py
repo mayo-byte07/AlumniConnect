@@ -20,6 +20,8 @@ def create_app() -> FastAPI:
         "http://192.168.30.1:8080",
         "http://192.168.1.58:8080",
         "http://192.168.182.1:8080",
+        "http://localhost:8081",
+        "http://127.0.0.1:8081",
         "http://localhost:5173",
         "http://127.0.0.1:5173",
         "http://192.168.30.1:5173",
@@ -43,6 +45,8 @@ def create_app() -> FastAPI:
 
     app.include_router(auth_router.router)
     app.include_router(alumni_router.router)
+    # mount public alumni endpoints
+    app.include_router(alumni_router.public_router)
     app.include_router(events_router.router)
     app.include_router(google_router.router)
 

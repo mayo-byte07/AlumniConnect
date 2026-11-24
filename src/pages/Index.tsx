@@ -4,6 +4,7 @@ import Features from "@/components/Features";
 import Stats from "@/components/Stats";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
+import PublicAlumniShowcase from "@/components/PublicAlumniShowcase";
 
 const Index = () => {
   return (
@@ -13,6 +14,7 @@ const Index = () => {
         <Hero />
         <Features />
         <Stats />
+        <PublicAlumniShowcase />
         <CTA />
       </main>
       <Footer />

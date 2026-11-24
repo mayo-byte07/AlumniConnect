@@ -5,9 +5,23 @@ import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Separator } from "@/components/ui/separator";
 import { GraduationCap, Mail, Lock, User, Building, ArrowLeft } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
+import { registerAndLogin } from "@/lib/utils";
 
 const SignUp = () => {
+  const navigate = useNavigate();
+
+  async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const form = e.currentTarget as HTMLFormElement;
+    const firstName = (form.querySelector('#firstName') as HTMLInputElement)?.value || '';
+    const lastName = (form.querySelector('#lastName') as HTMLInputElement)?.value || '';
+    const email = (form.querySelector('#email') as HTMLInputElement)?.value || '';
+    const password = (form.querySelector('#password') as HTMLInputElement)?.value || '';
+    const role = 'ALUMNI';
+    await registerAndLogin(email, password, role);
+    navigate('/profile', { state: { prefill: { first_name: firstName, last_name: lastName, department: (document.getElementById('institution') as HTMLInputElement)?.value || '' } } });
+  }
   return (
     <div className="min-h-screen bg-gradient-to-br from-accent via-background to-primary/5 flex items-center justify-center p-4">
       <div className="w-full max-w-md space-y-6">
@@ -29,7 +43,7 @@ const SignUp = () => {
             <p className="text-center text-muted-foreground">Create your account</p>
           </CardHeader>
           <CardContent className="space-y-6">
-            <form className="space-y-4">
+            <form className="space-y-4" onSubmit={onSubmit}>
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-2">
                   <Label htmlFor="firstName">First Name</Label>
@@ -116,7 +130,7 @@ const SignUp = () => {
                 </div>
               </div>
 
-              <Button className="w-full bg-gradient-to-r from-primary to-primary-light hover:from-primary-dark hover:to-primary">
+              <Button type="submit" className="w-full bg-gradient-to-r from-primary to-primary-light hover:from-primary-dark hover:to-primary">
                 Create Account
               </Button>
             </form>
