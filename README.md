@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 
 
@@ -19,3 +20,6 @@ npm i
 npm run dev
 ```
 
+=======
+# Alumni-
+>>>>>>> eea779b0d0d6f4e6fe35ab05964a5584192b09fd
